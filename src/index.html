@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InteractUp: student community for public speaking, leadership and peer support</title>
+<meta name="description" content="InteractUp is a student-led community for public speaking, leadership and peer support: weekly fluency batches, weekend debates, wellness circles and a University Immersion Programme. Reimagination concept.">
+<meta name="theme-color" content="#F0EDE7">
+<link rel="icon" href="assets/img/logo-96.png" type="image/png">
+<link rel="preload" href="assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<meta property="og:title" content="InteractUp, reimagined: a programme sheet">
+<meta property="og:description" content="Every InteractUp initiative, its cost and where to apply, on one fast, accessible page.">
+<meta property="og:image" content="https://prafullj0shi.github.io/interactup-reimagine/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+{{HEAD}}
+<nav class="tabs" aria-label="Sections">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#initiatives">Initiatives</a></li>
+    <li><a href="#streak">Streak</a></li>
+    <li><a href="#notices">Notices</a></li>
+    <li><a href="#archive">Archive</a></li>
+    <li><a href="#apply">Apply</a></li>
+    <li class="ext"><a href="immersion.html">Immersion</a></li>
+  </ul>
+</nav>
+<main id="main">
+
+<section id="overview" class="overview" aria-labelledby="h-overview">
+  <div>
+    <p class="label">Student leadership and public speaking community</p>
+    <h1 id="h-overview">InteractUp is where students practise speaking, leading and supporting each other.</h1>
+    <p class="lede">Members practise impromptu speaking in batches of four, debate on weekends, teach each other in peer-learning circles and meet in wellness and professional chapters. Most initiatives are free; each one lists its cost below.</p>
+    <blockquote class="motto">You don&rsquo;t have to be great to start, but you have to start to be great.<cite>InteractUp motto</cite></blockquote>
+    <div class="actions">
+      <a class="btn primary" href="{{WA}}" rel="noopener">Join the WhatsApp community</a>
+      <a class="textlink" href="#initiatives">Find your circle</a>
+    </div>
+    <ul class="pillars" aria-label="Three pillars">
+      <li><b>Supportive peer network</b><span>Students, MBAs, CAs and creatives meet as peers, not as a card-swapping network.</span></li>
+      <li><b>Impromptu expression</b><span>Weekly certified fluency batches to work through stage anxiety and public speaking fear.</span></li>
+      <li><b>Wellness and real friendships</b><span>Curated wellness circles where strangers become a support group.</span></li>
+    </ul>
+    <table class="readout" style="margin-top:var(--s-6)">
+      <caption class="label">Readout. Figures as published by InteractUp</caption>
+      <tbody>
+        <tr><th scope="row">Members</th><td>5,000+</td></tr>
+        <tr><th scope="row">Institutions</th><td>45+</td></tr>
+        <tr><th scope="row">Showcases held</th><td>120+</td></tr>
+        <tr><th scope="row">Active initiatives</th><td>14+ <span class="note">Nine are open to the public; all nine are in Table 1.</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <figure class="booth" id="booth" aria-labelledby="booth-cap">
+    <p class="label">Fig. 1 &middot; 30-second speaker booth</p>
+    <div class="well">
+      {{DIAL}}
+      <div class="clock" id="clock" aria-hidden="true">0:30</div>
+      <p class="topic empty" id="topic">Press &ldquo;Draw a topic&rdquo;, then speak out loud for 30 seconds: to a friend, a mirror or the wall.</p>
+      <div class="controls">
+        <button class="btn" type="button" id="draw">Draw a topic</button>
+        <button class="btn primary" type="button" id="start" disabled>Start 30 s</button>
+        <button class="btn" type="button" id="reset" disabled>Reset</button>
+      </div>
+      <p class="visually-hidden" id="clock-live" aria-live="polite"></p>
+    </div>
+    <figcaption id="booth-cap"><b>Fig. 1.</b> The community&rsquo;s drill against stage fear: a surprise topic and a short clock. Topics come from the current site&rsquo;s list. The current site records and scores your voice; this version keeps the drill without the microphone, so it works on every phone and nothing is recorded.</figcaption>
+  </figure>
+</section>
+
+<section id="initiatives" aria-labelledby="h-init">
+  <div class="sec-head rule-top">
+    <p class="label">Initiatives</p>
+    <h2 id="h-init">What you can join, how often it meets, what it costs</h2>
+    <p>Pick your main priority to narrow the list. Every row links straight to that initiative&rsquo;s own form or WhatsApp group.</p>
+  </div>
+  <form class="filter" id="prio-form" onsubmit="return false">
+    <fieldset class="filter">
+      <legend>What is your main priority right now?</legend>
+      <div class="chips">
+{{CHIPS}}
+      </div>
+    </fieldset>
+  </form>
+  <p class="status" id="init-status" aria-live="polite">Showing all 9 initiatives.</p>
+  <div class="table-wrap">
+    <table class="data" id="init-table">
+      <caption><b>Table 1.</b> Initiatives listed on interactup.in. The priority question and its matches come from the current site&rsquo;s &ldquo;Find your circle&rdquo; quiz.</caption>
+      <thead><tr><th scope="col">Initiative</th><th scope="col">What happens</th><th scope="col">Meets</th><th scope="col">Cost</th><th scope="col"><span class="visually-hidden">Apply</span></th></tr></thead>
+      <tbody>
+{{INITIATIVES}}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="streak" aria-labelledby="h-streak">
+  <div class="sec-head rule-top">
+    <p class="label">Certificate streak system</p>
+    <h2 id="h-streak">A loss pauses your streak. It never costs your level.</h2>
+  </div>
+  <div class="split">
+    <figure class="diagram-wrap" style="margin:0">
+      {{LADDER}}
+      <figcaption><b>Fig. 2.</b> The certificate ladder as a state diagram. Each win moves one level up. A loss at any ranked level leads to Paused; the next win returns you to the same level, and the climb continues from there. A loss as a Newcomer changes nothing; wins at Gold 1 keep the level.</figcaption>
+    </figure>
+    <div>
+      <p>Wins in soft-skill competitions, fluency debates and weekend showcases move you up a ladder of verified certificates: Bronze, Silver and Gold, two levels each. Every certificate carries a database verification ID for r&eacute;sum&eacute;s and job applications.</p>
+      <p class="label" style="margin-top:var(--s-5)">Try it</p>
+      <div class="sim">
+        <button class="btn" type="button" id="win">Win a match</button>
+        <button class="btn" type="button" id="lose">Lose a match</button>
+        <button class="btn" type="button" id="lreset">Reset</button>
+      </div>
+      <p class="log" id="log" aria-live="polite">Level: Newcomer. Streak: 0. Press &ldquo;Win a match&rdquo; to start climbing.</p>
+      <ul class="rules">
+        <li><b>Pauses on loss.</b> Losing does not reset your rank; your level is saved.</li>
+        <li><b>Resume.</b> Your next win picks up exactly where your streak paused.</li>
+        <li><b>Verification.</b> Each certificate has an ID you can cite on LinkedIn.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="notices" aria-labelledby="h-notices">
+  <div class="sec-head rule-top">
+    <p class="label">Events and notices</p>
+    <h2 id="h-notices">Open now, and recent notices</h2>
+  </div>
+  <h3 class="label" style="margin-bottom:var(--s-2)">Open competitions</h3>
+  <ol class="order">
+{{COMPETITIONS}}
+  </ol>
+  <h3 class="label" style="margin:var(--s-6) 0 var(--s-2)">Announcements</h3>
+  <ol class="order">
+{{NOTICES}}
+  </ol>
+</section>
+
+<section id="archive" aria-labelledby="h-archive">
+  <div class="sec-head rule-top">
+    <p class="label">From the archive</p>
+    <h2 id="h-archive">Leader talks, debates and workshops held so far</h2>
+  </div>
+  <div class="plates">
+{{PLATES}}
+  </div>
+  <details class="list">
+    <summary>All {{ARCHIVE_COUNT}} archive entries (posters and video clips on interactup.in)</summary>
+    <ul class="archive">
+{{ARCHIVE}}
+    </ul>
+  </details>
+</section>
+
+<section aria-labelledby="h-imm-teaser">
+  <div class="split rev">
+    <div class="sec-head rule-top" style="margin:0">
+      <p class="label">For institutions</p>
+      <h2 id="h-imm-teaser">University Immersion Programme, New Delhi</h2>
+      <p>Customisable multi-day programmes for universities and colleges: live market challenges, strategy games and structured behavioural observation, for deans, IQAC and placement cells.</p>
+      <p><a class="go" href="immersion.html">Read the programme and estimate a cohort</a></p>
+    </div>
+    <table class="readout">
+      <caption class="label">Readout. Programme facts</caption>
+      <tbody>
+        <tr><th scope="row">Duration</th><td>2&ndash;7 days</td></tr>
+        <tr><th scope="row">Cohort</th><td>20+ students</td></tr>
+        <tr><th scope="row">Location</th><td>New Delhi</td></tr>
+        <tr><th scope="row">From</th><td>&#8377;3,000 / student / day</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="apply" aria-labelledby="h-apply">
+  <div class="sec-head rule-top">
+    <p class="label">Application portal</p>
+    <h2 id="h-apply">Every way in, on one page</h2>
+    <p>Start with the WhatsApp community if you are unsure. Everything except LinkedIn Personal Branding is free.</p>
+  </div>
+  <div class="table-wrap">
+    <table class="data">
+      <caption><b>Table 2.</b> Registration forms and contacts published on interactup.in.</caption>
+      <thead><tr><th scope="col">Entry point</th><th scope="col">For</th><th scope="col"><span class="visually-hidden">Link</span></th></tr></thead>
+      <tbody>
+{{PORTAL}}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="split" style="margin-top:var(--s-8)">
+    <div class="sec-head" style="margin:0">
+      <p class="label">Contact</p>
+      <h2 id="h-contact">Ask the team a question</h2>
+      <p class="notice">How this form works: it does not send anything from this website. It writes your message and opens WhatsApp addressed to InteractUp&rsquo;s published team number, +91 83838 48516. You review it and press send there. If WhatsApp does not open, copy the message instead.</p>
+    </div>
+    <form class="form" id="contact" novalidate aria-labelledby="h-contact">
+      <div class="row2">
+        <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="c-name-err"><span class="err" id="c-name-err"></span></div>
+        <div class="field"><label for="c-email">Email <span class="muted">(optional)</span></label><input id="c-email" name="email" type="email" autocomplete="email" aria-describedby="c-email-err"><span class="err" id="c-email-err"></span></div>
+      </div>
+      <div class="field"><label for="c-topic">About</label>
+        <select id="c-topic" name="topic"><option>A general question</option>{{OPTIONS}}<option>University Immersion Programme</option><option>Partnership</option></select></div>
+      <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required aria-describedby="c-msg-err"></textarea><span class="err" id="c-msg-err"></span></div>
+      <div class="actions" style="margin:0">
+        <button class="btn primary" type="submit">Open in WhatsApp</button>
+        <button class="btn" type="button" id="c-copy">Copy message</button>
+      </div>
+      <p class="status" id="c-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+{{FOOT}}
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

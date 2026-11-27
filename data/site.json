@@ -1,0 +1,52 @@
+{
+  "whatsapp": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0",
+  "team_number": "918383848516",
+  "team_number_display": "+91 83838 48516",
+  "priorities": [
+    {"id": "all", "label": "Show all"},
+    {"id": "speaking", "label": "Impromptu speaking, stage fear, fluency"},
+    {"id": "branding", "label": "Personal branding and LinkedIn"},
+    {"id": "wellness", "label": "Wellness, support and friends"},
+    {"id": "casing", "label": "Case solving and business frameworks"},
+    {"id": "startup", "label": "Pitching and building a startup"}
+  ],
+  "initiatives": [
+    {"name": "Fluency Sessions", "what": "Small-group sessions with certified trainer Mrs. Shweta Shukla to work through speaking anxiety and stage fear.", "details": "Structured impromptu debates. Batches are capped at 4 people so each speaker gets individual feedback. Slots on Monday, Wednesday and Friday; speaking games, body-language coaching and winner badges.", "cadence": "Weekly batches", "cost": "Free coaching", "url": "https://forms.gle/SZy3e6jAoV2F4b1NA", "verb": "Apply", "tags": ["speaking"]},
+    {"name": "Weekend Active Showcases", "what": "Weekend debates, speech contests and open fluency rounds.", "details": "Speaking games on Saturday and Sunday. Regular attendance earns CV review credits, senior mentorship circles and offline meetups, and leads to the community's Inner Circle.", "cadence": "Every weekend", "cost": "Free", "url": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0", "verb": "Join", "tags": ["speaking", "casing"]},
+    {"name": "Mind Nutrients", "what": "Peer-learning circle: each member studies a topic and teaches it to the group in 10 minutes.", "details": "Circles of 6 to 7 members cover topics such as operations, case frameworks, startup models, valuation and AI. Invite-only; apply through the weekend showcase.", "cadence": "Weekly", "cost": "Invite only", "url": "https://forms.gle/HPDf9FKAobU9k91t7", "verb": "Apply", "tags": ["branding", "casing"]},
+    {"name": "Connect Circle", "what": "Peer support circle for emotional wellness and friendship.", "details": "Curated batches of 10 to 12 peers share university experiences, problems and weekly wins in a judgement-free online circle, with offline meetups.", "cadence": "Bi-weekly", "cost": "Free", "url": "https://forms.gle/EJ5njy2RpcLyCZdo7", "verb": "Apply", "tags": ["wellness"]},
+    {"name": "Theatre & Creative Arts", "what": "Theatre collective for scriptwriters, actors and artists.", "details": "Open to beginners. Online script-reading rounds, performance rounds and body-language exercises.", "cadence": "Weekend practice", "cost": "Free", "url": "https://forms.gle/PW6s6u4vn4RMKpxs8", "verb": "Apply", "tags": ["speaking", "wellness"]},
+    {"name": "InteractUp Social", "what": "Social welfare arm: donation drives, youth mental-health support and community service.", "details": "Local volunteer chapters with leadership roles and community welfare badges.", "cadence": "Monthly projects", "cost": "Free", "url": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0", "verb": "Join", "tags": ["wellness"]},
+    {"name": "LinkedIn Personal Branding", "what": "Mastermind group for building LinkedIn visibility and a personal brand.", "details": "Weekly content prompts, profile audits and mutual amplification lists, with joint mastermind sessions.", "cadence": "Lifetime access", "cost": "Paid, \u20b92,500", "url": "https://lnkd.in/dD9iUi76", "verb": "Apply", "tags": ["branding", "startup"]},
+    {"name": "Start-Up Group", "what": "Weekly check-ins for early-stage student founders: feedback, roadblocks, minimum viable products.", "details": "MVP testing with the community, co-founder matching with CA, MBA and tech members, and pitch practice at weekend showcases.", "cadence": "Weekly check-ins", "cost": "Free", "url": "https://wa.me/918383848516?text=Hi!%20I'm%20interested%20in%20joining%20the%20InteractUp%20Start-Up%20Group.", "verb": "Message", "tags": ["startup"]},
+    {"name": "Blueprint Syndicate", "what": "Partner with the core team to plan and launch new community projects.", "details": "Hands-on project management, team leading, visual marketing and operations design.", "cadence": "Project-based", "cost": "Free", "url": "https://forms.gle/HYiU5XBBmQqhFTzx6", "verb": "Apply", "tags": ["startup"]}
+  ],
+  "competitions": [
+    {"kind": "Active competition", "title": "Impromptu debates and stage presence", "text": "A surprise topic, two minutes to share your ideas, and a winner badge.", "url": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0", "act": "Join via WhatsApp"},
+    {"kind": "Live workshop", "title": "Connect Circle wellness mixer", "text": "Stories, bonding games and people who support your wellness and soft-skills goals.", "url": "https://forms.gle/EJ5njy2RpcLyCZdo7", "act": "Register"},
+    {"kind": "Ongoing challenge", "title": "Collaborative soft-skills case challenge", "text": "Solve practical business and social problems in groups of three.", "url": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0", "act": "Join via WhatsApp"}
+  ],
+  "notices": [
+    {"when": "May 2026 \u00b7 Slots", "title": "Mrs. Shukla's fluency chapters: Monday and Wednesday slots", "text": "Two remaining places in the impromptu speaking and operations coaching batches; batches are capped at four people.", "url": "https://forms.gle/SZy3e6jAoV2F4b1NA", "act": "Book a slot"},
+    {"when": "May 2026 \u00b7 Community", "title": "Connect Circle: Bangalore city chapter meetup", "text": "Offline mixer for CA, MBA and tech members: referrals, CV feedback and support chapters.", "url": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0", "act": "Request an invite"},
+    {"when": "May 2026 \u00b7 Milestone", "title": "InteractUp crosses 5,000 members", "text": "The community reported 400+ business case outlines solved and 300+ students helped with stage anxiety.", "url": "", "act": ""}
+  ],
+  "plates": [
+    {"img": "paytm_talk.webp", "title": "Leader Talk: VP, Paytm", "tag": "Leader Talks", "alt": "Event poster for an InteractUp Leader Talk with a Vice President of Paytm"},
+    {"img": "bain_talk.webp", "title": "Leader Talk: VP, Bain & Company", "tag": "Leader Talks", "alt": "Event poster for an InteractUp Leader Talk with a Vice President of Bain & Company"},
+    {"img": "volvo_talk.webp", "title": "Leader Talk: HR Lead, Volvo India", "tag": "Leader Talks", "alt": "Event poster for an InteractUp Leader Talk with the HR Lead of Volvo India"},
+    {"img": "orators_arena.webp", "title": "The Orator's Arena tournament", "tag": "Debates & Battles", "alt": "Poster for The Orator's Arena, an InteractUp public speaking tournament"}
+  ],
+  "portal": [
+    {"name": "InteractUp WhatsApp (official)", "for": "Main entry point: talk to members, join weekend debates.", "url": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0", "act": "Join"},
+    {"name": "Connect Circle registration", "for": "Curated wellness circles of 10 to 12 peers.", "url": "https://forms.gle/EJ5njy2RpcLyCZdo7", "act": "Form"},
+    {"name": "Certified fluency coaching", "for": "A place in Mrs. Shweta Shukla's weekly 4-person batches.", "url": "https://forms.gle/SZy3e6jAoV2F4b1NA", "act": "Form"},
+    {"name": "Mind Nutrients", "for": "Invite-only weekly peer-teaching network.", "url": "https://forms.gle/HPDf9FKAobU9k91t7", "act": "Form"},
+    {"name": "Blueprint Syndicate", "for": "Co-create and co-lead community and startup projects.", "url": "https://forms.gle/HYiU5XBBmQqhFTzx6", "act": "Form"},
+    {"name": "Theatre collective", "for": "Writing, script reading and live acting meetups.", "url": "https://forms.gle/PW6s6u4vn4RMKpxs8", "act": "Form"},
+    {"name": "Professionals group (MBA/CA)", "for": "Local MBA and CA city networking meetups.", "url": "https://forms.gle/VrsZXdP883nYTSEh6", "act": "Form"},
+    {"name": "Professionals group (non-MBA)", "for": "Local corporate chapters and referrals.", "url": "https://forms.gle/LbWEk6DzjZNLBHP2A", "act": "Form"},
+    {"name": "LinkedIn Personal Branding", "for": "Paid lifetime access (\u20b92,500).", "url": "https://lnkd.in/dD9iUi76", "act": "Link"},
+    {"name": "Partnerships and questions", "for": "WhatsApp the team: +91 83838 48516.", "url": "https://wa.me/918383848516", "act": "Chat"}
+  ]
+}
