@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mock_press_samay",
+    "type": "video",
+    "category": "videos",
+    "tag": "Reels & Clips",
+    "title": "Mock Press: Samay Raina Simulation",
+    "desc": "A highly entertaining mock press session demonstrating confident humor, body language, and spontaneous speech skills.",
+    "url": "https://www.interactup.in/assets/gallery/mock_press_samay.mp4"
+  },
+  {
+    "id": "mock_press_rahul",
+    "type": "video",
+    "category": "videos",
+    "tag": "Reels & Clips",
+    "title": "Mock Press: Rahul Gandhi Simulation",
+    "desc": "An incredible mock press event where student builders roleplay press conferences under extreme cross-examination.",
+    "url": "https://www.interactup.in/assets/gallery/mock_press_rahul.mp4"
+  },
+  {
+    "id": "jam_reel_1",
+    "type": "video",
+    "category": "videos",
+    "tag": "Reels & Clips",
+    "title": "Reel: JAM 2.0 Speaking Clash",
+    "desc": "High-energy visual recap of student builders crushing stage anxiety in 60-second impromptu games.",
+    "url": "https://www.interactup.in/assets/gallery/jam_reel_1.mp4"
+  },
+  {
+    "id": "jam_reel_2",
+    "type": "video",
+    "category": "videos",
+    "tag": "Reels & Clips",
+    "title": "Reel 2: JAM 2.0 Speaking Clash",
+    "desc": "Fast-paced Just A Minute (JAM) rounds showcasing rapid upskilling and stage presence.",
+    "url": "https://www.interactup.in/assets/gallery/jam_reel_2.mp4"
+  },
+  {
+    "id": "inspire_agam",
+    "type": "image",
+    "category": "talks",
+    "tag": "Leader Talks",
+    "title": "Inspire Talk: Agam Agarwal",
+    "desc": "Tech Lead Agam Agarwal shares keys to scaling operations and cracking software mastermind frameworks.",
+    "url": "https://www.interactup.in/assets/gallery/inspire_agam.png"
+  },
+  {
+    "id": "inspire_rajeev",
+    "type": "image",
+    "category": "talks",
+    "tag": "Leader Talks",
+    "title": "Inspire Talk: Rajeev Tiwari",
+    "desc": "VP-level strategic insights on leading teams, driving execution, and launching soft-skill growth hubs.",
+    "url": "https://www.interactup.in/assets/gallery/inspire_rajeev.png"
+  },
+  {
+    "id": "cfa_talk",
+    "type": "image",
+    "category": "talks",
+    "tag": "Leader Talks",
+    "title": "Leader Talk: CA & CFA Elite",
+    "desc": "A dedicated masterclass for CA and CFA aspirants on breaking operational and corporate casework bottlenecks.",
+    "url": "https://www.interactup.in/assets/gallery/cfa_talk.png"
+  },
+  {
+    "id": "volvo_talk",
+    "type": "image",
+    "category": "talks",
+    "tag": "Leader Talks",
+    "title": "Leader Talk: HR Lead, Volvo India",
+    "desc": "Deep dive into recruitment psychology, resume casing reviews, and building corporate communication value.",
+    "url": "https://www.interactup.in/assets/gallery/volvo_talk.png"
+  },
+  {
+    "id": "paytm_talk",
+    "type": "image",
+    "category": "talks",
+    "tag": "Leader Talks",
+    "title": "Leader Talk: VP, Paytm",
+    "desc": "Tech operations, scaling customer products, and starting up as early-stage Gen-Z builders.",
+    "url": "https://www.interactup.in/assets/gallery/paytm_talk.png"
+  },
+  {
+    "id": "darpan_talk",
+    "type": "image",
+    "category": "talks",
+    "tag": "Leader Talks",
+    "title": "Leader Talk: Darpan Vashishtha",
+    "desc": "Corporate career blueprints, imposter syndrome elimination, and structured personal branding strategies.",
+    "url": "https://www.interactup.in/assets/gallery/darpan_talk.png"
+  },
+  {
+    "id": "bain_talk",
+    "type": "image",
+    "category": "talks",
+    "tag": "Leader Talks",
+    "title": "Leader Talk: VP, Bain & Company",
+    "desc": "Case interview frameworks, casing essentials, and operations mastery from a top-tier consulting leader.",
+    "url": "https://www.interactup.in/assets/gallery/bain_talk.png"
+  },
+  {
+    "id": "speaking_battle_intense",
+    "type": "image",
+    "category": "battles",
+    "tag": "Debates & Battles",
+    "title": "Intense Speaking Battle",
+    "desc": "A high-energy impromptu debating tournament designed to help students eliminate speaking anxiety.",
+    "url": "https://www.interactup.in/assets/gallery/speaking_battle_intense.png"
+  },
+  {
+    "id": "speaking_battle",
+    "type": "image",
+    "category": "battles",
+    "tag": "Debates & Battles",
+    "title": "Weekly Speaking Battle",
+    "desc": "Weekend active showcases where builders practice impromptu debates under Mrs. Shweta Shukla's coaching.",
+    "url": "https://www.interactup.in/assets/gallery/speaking_battle.png"
+  },
+  {
+    "id": "orators_arena",
+    "type": "image",
+    "category": "battles",
+    "tag": "Debates & Battles",
+    "title": "The Orator's Arena Tournament",
+    "desc": "Public speaking battles structured with dynamic topics and peer-evaluated scoring feedback.",
+    "url": "https://www.interactup.in/assets/gallery/orators_arena.png"
+  },
+  {
+    "id": "turncoat",
+    "type": "image",
+    "category": "battles",
+    "tag": "Debates & Battles",
+    "title": "Turncoat Debate Challenge",
+    "desc": "Impromptu turncoat round practice to boost mental agility and conquer stage fear in 3 days.",
+    "url": "https://www.interactup.in/assets/gallery/turncoat.png"
+  },
+  {
+    "id": "hustle_market",
+    "type": "image",
+    "category": "workshops",
+    "tag": "Workshops & Meetups",
+    "title": "Hustle & Market Masterclass",
+    "desc": "Interactive marketing strategies, brand cases, and collaborative startup ideation check sheets.",
+    "url": "https://www.interactup.in/assets/gallery/hustle_market.png"
+  },
+  {
+    "id": "cv_review",
+    "type": "image",
+    "category": "workshops",
+    "tag": "Workshops & Meetups",
+    "title": "CV Review & Mock Interviews",
+    "desc": "One-on-one resume feedback directories and casing nutrients to unlock top-tier jobs.",
+    "url": "https://www.interactup.in/assets/gallery/cv_review.png"
+  },
+  {
+    "id": "meetup_bangalore",
+    "type": "image",
+    "category": "workshops",
+    "tag": "Workshops & Meetups",
+    "title": "Professional Meetup Bangalore",
+    "desc": "Offline city networking mixer bringing CA, MBA, and tech builders together in Bangalore.",
+    "url": "https://www.interactup.in/assets/gallery/meetup_bangalore.png"
+  },
+  {
+    "id": "startup_scaleup",
+    "type": "image",
+    "category": "workshops",
+    "tag": "Workshops & Meetups",
+    "title": "StartUp to ScaleUp: Satya Mehta",
+    "desc": "Founding operations checklists, minimum viable products, and pitch frameworks for early-stage builders.",
+    "url": "https://www.interactup.in/assets/gallery/startup_scaleup.png"
+  }
+]
