@@ -1,118 +1,107 @@
-# DESIGN.md
+# Design
 
-Design system for the InteractUp website reimagination. Written before any page code; every value used in `assets/css/site.css` comes from this file.
+InteractUp is a student community for public speaking, leadership and peer support. This redesign sets its website as an **issued programme sheet**: the printed running order a speaker is handed backstage, crossed with the discipline of a technical instrument plate. It should look as if it were typeset and issued, not generated.
 
-## 1. Intent
+The page answers three questions in order: what InteractUp is, which initiative fits me and what it costs, and where I apply. Everything else (the streak rules, notices, the archive, the immersion programme) supports those three.
 
-InteractUp is a student community for public speaking, peer support and leadership. The current site carries that content, but it sits behind a splash loader, a 12-item sidebar, a theme toggle, a 3D orbit animation, heavy media and a member/admin console bundled into the same page (15,677 KiB transferred; mobile LCP 27.2 s, median of 3 Lighthouse runs).
+## Why this direction
 
-The redesign treats the site as a **printed programme**: a reader should be able to answer three questions in under a minute.
+- The community's core drill is a timed talk: a surprise topic and a 30-second clock. The one instrument on the page is that clock (Fig. 1). It is a working stopwatch, not an illustration. Remove it and a plain timer with the same buttons remains.
+- A programme sheet is built from things a reader can act on: a running order, a timetable, a list of contacts. So the layout is tables, ruled lists and captioned figures, not cards.
+- It passes the substitution test. Swap the logo and name and the page no longer makes sense: the figures are a speaking clock and a certificate ladder, and every row links to a real InteractUp form or WhatsApp group.
 
-1. What is InteractUp? (one sentence, their own motto)
-2. Which initiative fits me, what does it cost, and how often does it meet?
-3. Where do I apply?
+## Avoid (checked before every commit)
 
-Everything else (archive, immersion programme, streak ladder) is reference material, laid out like a well-set report: one column for reading, a narrow margin for notes and figures.
+- Multi-hue gradients, glows, halos, glassmorphism, neon, `backdrop-filter`, drop shadows.
+- Hero formula: pill badge, giant headline, two buttons, logo strip. Three identical feature cards. Uniform card grids. Rounded icon tiles.
+- Giant decorative statistics. InteractUp's published figures (5,000+ members and so on) appear once, in a small readout table, with "as published by InteractUp" beside them.
+- Fake section indices such as "01 / THE VISION". Numbers appear only where the source numbers things (the four-stage learning cycle, figure and table captions).
+- Emoji, stock icon sets, decorative illustrations, pulsing dots, scroll-triggered fade-ins.
+- Vague taglines and filler adjectives ("premium", "seamless", "next-generation"). Copy keeps the fact and drops the adjective.
+- Invented content. No made-up stats, testimonials, partner logos or names. Committee rosters stay out because the source marks them as demo data.
 
-## 2. Colour
+## Colour
 
-One accent. Everything else is ink on paper.
+One ink family and one accent. The accent is InteractUp's own brand orange (`#EA580C` on interactup.in), deepened until it passes WCAG AA as text on the paper.
 
-| Token | Value | Use | Contrast on `paper` |
-|---|---|---|---|
-| `paper` | `#FBFAF6` | page background | — |
-| `paper-2` | `#F2EFE7` | table header, form fields, diagram canvas | — |
-| `ink` | `#1C1D21` | body text, headings, strokes | 16.1 : 1 |
-| `muted` | `#4A4D55` | secondary text, captions | 8.1 : 1 |
-| `soft` | `#62656D` | margin notes, table meta | 5.6 : 1 |
-| `rule` | `rgba(28,29,33,0.14)` | hairlines (decorative only) | — |
-| `rule-solid` | `#8E8A80` | input borders, diagram strokes | 3.3 : 1 |
-| `accent` | `#A4321C` | primary action, focus ring, 1–2 focal marks per view | 6.6 : 1 (white on accent 6.9 : 1) |
-| `accent-tint` | `rgba(164,50,28,0.07)` | focal diagram node fill | — |
+| Role | Value | Contrast on paper | Use |
+| --- | --- | --- | --- |
+| Paper | `#F0EDE7` | | Page ground |
+| Sheet | `#F7F5F1` | | Table bands, form fields, figure wells |
+| Ink | `#161412` | 15.7:1 | Text, rules that carry structure, the clock face |
+| Muted | `#45413B` | 8.7:1 | Captions, meta, secondary labels |
+| Quiet | `#6B665E` | 4.9:1 | Field borders, tick marks, disabled text |
+| Hairline | `#B9B3A8` | rules only | Table lines and separators (never text) |
+| Accent, kiln orange | `#A83C0C` | 5.4:1 (white on it 6.3:1) | Primary action, focus ring, the clock hand, the focal node of Fig. 2 |
 
-Rules:
+The accent appears on at most four kinds of element across the whole site. Paid versus free is said in words ("Paid, ₹2,500"), not colour.
 
-- No gradients, glows or shadows. Separation is done with whitespace and 1px rules.
-- The accent is never decoration. It marks the single primary action per section, the focus ring, and at most two elements per diagram.
-- Links are `ink` with an underline; hover moves the underline to `accent`.
-- Every text/background pair is checked against WCAG 2.x AA (4.5 : 1 body, 3 : 1 for large text and essential strokes).
+## Type
 
-## 3. Typography
+Two families, both self-hosted and subset to Latin plus the rupee sign (about 44 KB in total):
 
-Two families, both self-hosted as WOFF2 (Latin subset), `font-display: swap`.
+- **IBM Plex Sans**, Regular 400 and SemiBold 600, for prose, headings and labels. Labels are set in small capitals with +0.04em tracking.
+- **IBM Plex Mono**, Regular 400, for every number, price, time, cadence and the document head. Tabular figures throughout.
 
-| Family | Role | Why |
-|---|---|---|
-| **Newsreader** (variable, opsz 6–72, wght 400–600, + italic) | headings, body copy, pull quote | a reading serif with an optical-size axis: large sizes tighten, small sizes open up |
-| **IBM Plex Sans** (400, 600) | navigation, labels, tables, buttons, figures, diagram text | clear figures and tabular numerals for prices and dates |
+No Inter, Roboto, Space Grotesk, Geist or display serif.
 
-No third family. Monospace is not needed on this site.
+### Type scale (fixed, px / line-height)
 
-### Type scale (fixed, ratio ≈ 1.25, base 18px)
+| Token | Size | Line | Use |
+| --- | --- | --- | --- |
+| `--t-xs` | 12 | 16 | Small-caps labels, figure captions, document head |
+| `--t-sm` | 14 | 20 | Table cells, meta, form labels |
+| `--t-md` | 16 | 26 | Body |
+| `--t-lg` | 20 | 28 | Section titles (h2), lede |
+| `--t-xl` | 28 | 34 | Page title (h1) |
+| `--t-xxl` | 44 | 44 | The clock readout only |
 
-| Step | px / line-height | Family | Use |
-|---|---|---|---|
-| `--t-xs` | 13 / 18 | Plex | eyebrows (uppercase, +0.08em), diagram sublabels |
-| `--t-sm` | 15 / 22 | Plex | nav, tables, captions, buttons, margin notes |
-| `--t-md` | 18 / 30 | Newsreader | body |
-| `--t-lg` | 22 / 30 | Newsreader | lede, h3 |
-| `--t-xl` | 28 / 34 | Newsreader 500 | h2 |
-| `--t-2xl` | 36 / 42 | Newsreader 500 | h1 on mobile |
-| `--t-3xl` | 52 / 58 | Newsreader 500 | h1 on desktop (≥ 900px) |
+## Spacing scale (fixed, px)
 
-Body measure is capped at 68ch.
+`4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96`, as `--s-1` to `--s-9`. Denser inside a table (8 and 12) than between sections (64 and 96). No other values.
 
-## 4. Spacing
+## Grid and form
 
-4px base. Only these values are used for margins, padding and gaps:
+- A centred sheet, at most 1,040 px wide, with 16 px side margins on phones and 32 px from 720 px up.
+- A 12-column grid on desktop. The reading column is 7 columns (about 600 px); figures and readouts take the other 5.
+- Hairline rules separate regions. Zero border radius. Zero shadow.
+- Corner registration marks on the sheet and a document head: series, revision, issue date and source.
+- Every figure and table has a caption of the form "Fig. 1." or "Table 2." under or above it.
 
-`4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96`  → `--s-1 … --s-9`
+## Page structure
 
-- Section rhythm: `--s-8` (64) between sections on mobile, `--s-9` (96) on desktop.
-- Each section opens with a 1px `rule` and an eyebrow number (`01`, `02` …), like a report chapter.
+**index.html, the programme sheet**
 
-## 5. Layout
+1. Document head and tab navigation: Overview, Initiatives, Streak, Notices, Archive, Apply, then Immersion (its own page).
+2. Overview: what InteractUp is, the motto, the primary action (join the WhatsApp community), the three pillars as a ruled list, the published figures as a small readout, and **Fig. 1, the 30-second speaker booth**.
+3. Initiatives: **Table 1**, all nine initiatives with cadence, cost and a direct apply link, filtered by "What is your main priority right now?" (the question from the current site's circle quiz). Each row opens for details.
+4. Streak: **Fig. 2**, the certificate ladder as a state diagram, with Win and Loss buttons that move a marker through it.
+5. Notices: open competitions and the May 2026 notices, as a dated running order.
+6. Archive: four posters with captions and the full list of 19 archive entries.
+7. Apply and contact: **Table 3**, all ten entry points, and a contact form that writes a WhatsApp message.
 
-- Container max 1120px, side padding 24px (16px under 400px).
-- Desktop (≥ 900px): two-column grid, `minmax(0, 680px)` reading column + `280px` margin column, 64px gap. Margin holds sidenotes, key figures and small diagrams' captions.
-- Mobile: one column; margin notes drop below the paragraph they annotate.
-- No card grids. Repeated items are **tables** (initiatives, portal links) or **numbered lists with rules** (pillars, stages).
+**immersion.html, the University Immersion Programme**
 
-## 6. Components
+Key facts readout, the four-stage learning cycle (Fig. 3), competencies, formats and mind games, the day-by-day schedule, the cohort estimator, inclusions, outcomes and a proposal form that hands off to WhatsApp, exactly as the current page does.
 
-| Component | Spec |
-|---|---|
-| Button (primary) | Plex 600 15px, `accent` fill, white text, 12×16 padding, radius 4, no shadow. One per section at most. |
-| Button (secondary) | Plex 600 15px, transparent, 1px `ink` border, radius 4. |
-| Filter chips | `button[aria-pressed]`, 1px `rule-solid` border; pressed = `ink` fill, `paper` text. |
-| Table | Plex 15px, `paper-2` header row, 1px rules between rows, no zebra, numerals tabular. On < 700px rows stack with `data-label` captions. |
-| Focus | 2px `accent` outline, 2px offset, on every interactive element. Never removed. |
-| Figures | caption in Plex 15px `muted`, figure number in 600. |
+## Figures
 
-## 7. Diagrams
+Diagrams follow the editorial diagram rules: inline SVG on the paper ground, right-angle connectors only, at most 9 nodes and 12 arrows, accent on one or two elements, every label on an opaque mask, `role="img"` with a `<title>` and `<desc>`. The static frame carries every fact; interaction only highlights.
 
-Diagrams follow the editorial diagram rules (inline SVG, accessible `<title>`/`<desc>`, right-angle connectors, ≤ 9 nodes, accent on 1–2 elements, no shadows). Site tokens replace the diagram defaults:
+- **Fig. 1, speaker booth clock.** A 30-second dial: one tick per second, a numeral every five, a kiln-orange hand. The readout under it is Plex Mono. Draw a topic, start, the hand steps once a second, and the last five seconds are announced to screen readers.
+- **Fig. 2, certificate ladder.** Seven levels stacked bottom to top (Newcomer, Bronze 2 to Gold 1) with a Paused state beside them. Accent on the Paused node and its return arrow, because that is the rule worth remembering: a loss pauses the streak and never costs the level.
+- **Fig. 3, four-stage learning cycle.** Four nodes in a loop on the immersion page. Accent on Applied simulation, where each cycle starts.
 
-- paper/ink/muted/accent as in §2; node names in Plex 600, sublabels and arrow labels in Plex 400 uppercase 11px.
-- Source files live in `docs/diagrams/` and are inlined into `index.html`.
+## Interaction
 
-## 8. Motion and interaction
+- Filters are real `<input type="radio">` controls, so they work with a keyboard and announce their state. Result counts go to an `aria-live` region.
+- Every control has a visible 2 px kiln-orange focus ring offset by 2 px, and touch targets of at least 44 px.
+- Forms never pretend to send. Labelled as such, they compose a WhatsApp message to InteractUp's published number (+91 83838 48516) and open it; a copy button is the fallback.
+- `prefers-reduced-motion: reduce` removes the hand's 150 ms easing. Nothing else moves.
+- All content and links are in the HTML. JavaScript (one small file, no framework) adds the filters, clock, ladder, estimator and form hand-off.
 
-- No splash screen, no auto-play, no parallax, no scroll-jacking.
-- `prefers-reduced-motion` disables the only transition (the practice timer bar).
-- Every interactive feature works by keyboard and announces results through `aria-live`.
-- Without JavaScript the page is complete: all initiatives listed, all links working. JS only adds filtering, the circle finder, the practice timer and the cost estimator.
+## Accessibility and performance targets
 
-## 9. Performance budget
-
-| Item | Budget |
-|---|---|
-| HTML + CSS + JS (uncompressed) | < 90 KB |
-| Fonts | 4 WOFF2 files, < 280 KB total, only Latin |
-| Images | WebP, lazy-loaded below the fold, explicit width/height |
-| Third-party requests | 0 on load |
-| Lighthouse (mobile) | ≥ 90 in all four categories |
-
-## 10. Content rule
-
-Every fact on the page (numbers, initiatives, prices, schedules, names, links) comes from the live interactup.in site as fetched on 27 Nov 2026. See `docs/CONTENT-SOURCES.md`. Where the original copy was promotional, the redesign keeps the fact and drops the adjectives.
+- WCAG 2.2 AA contrast for all text, semantic landmarks, a skip link, real tables with header cells, alt text on every image.
+- Mobile first. Tables reflow into labelled rows below 720 px. No horizontal page scroll at 320 px.
+- No third-party requests. Lighthouse 95 or more on all four categories, mobile and desktop, measured against the current site's baseline in `docs/lighthouse/`.
