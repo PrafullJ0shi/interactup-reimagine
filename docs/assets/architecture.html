@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InteractUp reimagined · Architecture</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --color-paper:#F0EDE7; --color-ink:#161412; --color-muted:#45413B; --color-accent:#A83C0C; }
+    body { font-family:'IBM Plex Sans', system-ui, sans-serif; background:var(--color-paper); color:var(--color-ink); padding:3rem 2rem; }
+    .frame { max-width:1240px; margin:0 auto; }
+    .eyebrow { font-family:'IBM Plex Mono', ui-monospace, monospace; font-size:.66rem; letter-spacing:.18em; text-transform:uppercase; color:var(--color-muted); margin-bottom:.5rem; }
+    h1 { font-size:1.5rem; font-weight:600; line-height:1.2; margin-bottom:1.5rem; }
+    .scroll { overflow-x:auto; }
+    svg { width:100%; min-width:1208px; display:block; }
+  </style>
+</head>
+<body>
+<div class="frame">
+  <p class="eyebrow">Architecture · build and deploy</p>
+  <h1>How the programme sheet is built and served</h1>
+  <div class="scroll">
+  <svg viewBox="0 0 1208 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="architecture-title architecture-desc">
+    <title id="architecture-title">InteractUp reimagined: build and deploy</title>
+    <desc id="architecture-desc">Content data and page templates are combined by one Python build script into two static HTML pages, which are pushed with the hand-written assets to GitHub, served by GitHub Pages to the visitor's browser, and every apply link leads to InteractUp's own forms and WhatsApp groups.</desc>
+    <defs>
+      <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#45413B"/></marker>
+      <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#A83C0C"/></marker>
+    </defs>
+
+    <rect width="100%" height="100%" fill="#F0EDE7"/>
+
+    <!-- Zones -->
+    <rect x="16" y="40" width="576" height="264" fill="rgba(22,20,18,0.02)" stroke="rgba(22,20,18,0.18)" stroke-width="0.8"/>
+    <rect x="28" y="44" width="148" height="12" fill="#F0EDE7"/>
+    <text x="32" y="53" fill="#6B665E" font-size="8" font-family="'IBM Plex Mono', monospace" letter-spacing="0.14em">BUILD · ON YOUR MACHINE</text>
+    <rect x="616" y="40" width="376" height="264" fill="rgba(22,20,18,0.02)" stroke="rgba(22,20,18,0.18)" stroke-width="0.8"/>
+    <rect x="628" y="44" width="76" height="12" fill="#F0EDE7"/>
+    <text x="632" y="53" fill="#6B665E" font-size="8" font-family="'IBM Plex Mono', monospace" letter-spacing="0.14em">GITHUB</text>
+
+    <!-- Arrows first -->
+    <path d="M 176,104 H 196 Q 204,104 204,112 V 132 Q 204,140 212,140 H 232" fill="none" stroke="#45413B" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <path d="M 176,200 H 196 Q 204,200 204,192 V 172 Q 204,164 212,164 H 232" fill="none" stroke="#45413B" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="376" y1="152" x2="432" y2="152" stroke="#A83C0C" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+    <path d="M 576,144 H 596 Q 604,144 604,152 V 180 Q 604,188 612,188 H 632" fill="none" stroke="#45413B" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <path d="M 576,248 H 596 Q 604,248 604,240 V 220 Q 604,212 612,212 H 632" fill="none" stroke="#45413B" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="776" y1="200" x2="832" y2="200" stroke="#45413B" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="976" y1="200" x2="1032" y2="200" stroke="#45413B" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="1104" y1="232" x2="1104" y2="320" stroke="#45413B" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+
+    <!-- Arrow labels (opaque masks, gap from stroke) -->
+    <rect x="384" y="128" width="40" height="12" fill="#F0EDE7"/>
+    <text x="404" y="137" fill="#A83C0C" font-size="8" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">WRITES</text>
+    <rect x="782" y="176" width="44" height="12" fill="#F0EDE7"/>
+    <text x="804" y="185" fill="#45413B" font-size="8" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">DEPLOY</text>
+    <rect x="984" y="176" width="40" height="12" fill="#F0EDE7"/>
+    <text x="1004" y="185" fill="#45413B" font-size="8" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">HTTPS</text>
+    <rect x="1112" y="270" width="36" height="12" fill="#F0EDE7"/>
+    <text x="1114" y="279" fill="#45413B" font-size="8" font-family="'IBM Plex Mono', monospace" letter-spacing="0.08em">APPLY</text>
+
+    <!-- Node: data (store) -->
+    <rect x="32" y="72" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="32" y="72" width="144" height="64" fill="rgba(22,20,18,0.05)" stroke="#45413B" stroke-width="1"/>
+    <rect x="40" y="80" width="32" height="12" fill="transparent" stroke="rgba(69,65,59,0.5)" stroke-width="0.8"/>
+    <text x="56" y="89" fill="#45413B" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">JSON</text>
+    <text x="104" y="108" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">Content data</text>
+    <text x="104" y="124" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">data/*.json</text>
+
+    <!-- Node: templates (store) -->
+    <rect x="32" y="168" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="32" y="168" width="144" height="64" fill="rgba(22,20,18,0.05)" stroke="#45413B" stroke-width="1"/>
+    <rect x="40" y="176" width="32" height="12" fill="transparent" stroke="rgba(69,65,59,0.5)" stroke-width="0.8"/>
+    <text x="56" y="185" fill="#45413B" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">HTML</text>
+    <text x="104" y="204" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">Page templates</text>
+    <text x="104" y="220" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">src/*.html</text>
+
+    <!-- Node: build.py (focal) -->
+    <rect x="232" y="120" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="232" y="120" width="144" height="64" fill="rgba(168,60,12,0.08)" stroke="#A83C0C" stroke-width="1.2"/>
+    <rect x="240" y="128" width="24" height="12" fill="transparent" stroke="rgba(168,60,12,0.5)" stroke-width="0.8"/>
+    <text x="252" y="137" fill="#A83C0C" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">PY</text>
+    <text x="304" y="156" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">Build script</text>
+    <text x="304" y="172" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">scripts/build.py</text>
+
+    <!-- Node: static pages -->
+    <rect x="432" y="120" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="432" y="120" width="144" height="64" fill="#F7F5F1" stroke="#161412" stroke-width="1"/>
+    <rect x="440" y="128" width="28" height="12" fill="transparent" stroke="rgba(22,20,18,0.4)" stroke-width="0.8"/>
+    <text x="454" y="137" fill="#161412" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">OUT</text>
+    <text x="504" y="156" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">Two static pages</text>
+    <text x="504" y="172" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">index · immersion</text>
+
+    <!-- Node: assets -->
+    <rect x="432" y="216" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="432" y="216" width="144" height="64" fill="#F7F5F1" stroke="#161412" stroke-width="1"/>
+    <rect x="440" y="224" width="40" height="12" fill="transparent" stroke="rgba(22,20,18,0.4)" stroke-width="0.8"/>
+    <text x="460" y="233" fill="#161412" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATIC</text>
+    <text x="504" y="252" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">CSS, JS, fonts</text>
+    <text x="504" y="268" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">assets/ · 44 KB fonts</text>
+
+    <!-- Node: GitHub repo (cloud) -->
+    <rect x="632" y="168" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="632" y="168" width="144" height="64" fill="rgba(22,20,18,0.03)" stroke="rgba(22,20,18,0.45)" stroke-width="1"/>
+    <rect x="640" y="176" width="24" height="12" fill="transparent" stroke="rgba(22,20,18,0.3)" stroke-width="0.8"/>
+    <text x="652" y="185" fill="#45413B" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">GIT</text>
+    <text x="704" y="204" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">Repository</text>
+    <text x="704" y="220" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">main branch</text>
+
+    <!-- Node: GitHub Pages (focal) -->
+    <rect x="832" y="168" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="832" y="168" width="144" height="64" fill="rgba(168,60,12,0.08)" stroke="#A83C0C" stroke-width="1.2"/>
+    <rect x="840" y="176" width="28" height="12" fill="transparent" stroke="rgba(168,60,12,0.5)" stroke-width="0.8"/>
+    <text x="854" y="185" fill="#A83C0C" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CDN</text>
+    <text x="904" y="204" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">GitHub Pages</text>
+    <text x="904" y="220" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">no server, no database</text>
+
+    <!-- Node: browser (input/user) -->
+    <rect x="1032" y="168" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="1032" y="168" width="144" height="64" fill="rgba(69,65,59,0.10)" stroke="#6B665E" stroke-width="1"/>
+    <rect x="1040" y="176" width="28" height="12" fill="transparent" stroke="rgba(107,102,94,0.5)" stroke-width="0.8"/>
+    <text x="1054" y="185" fill="#45413B" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">USER</text>
+    <text x="1104" y="204" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">Visitor's browser</text>
+    <text x="1104" y="220" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">works without JS</text>
+
+    <!-- Node: InteractUp channels (external) -->
+    <rect x="1032" y="320" width="144" height="64" fill="#F0EDE7"/>
+    <rect x="1032" y="320" width="144" height="64" fill="rgba(69,65,59,0.10)" stroke="#6B665E" stroke-width="1" stroke-dasharray="4,3"/>
+    <rect x="1040" y="328" width="28" height="12" fill="transparent" stroke="rgba(107,102,94,0.5)" stroke-width="0.8"/>
+    <text x="1054" y="337" fill="#45413B" font-size="7" font-family="'IBM Plex Mono', monospace" text-anchor="middle" letter-spacing="0.08em">EXT</text>
+    <text x="1104" y="356" fill="#161412" font-size="12" font-weight="600" font-family="'IBM Plex Sans', sans-serif" text-anchor="middle">InteractUp channels</text>
+    <text x="1104" y="372" fill="#45413B" font-size="9" font-family="'IBM Plex Mono', monospace" text-anchor="middle">forms · WhatsApp</text>
+
+    <!-- Legend strip -->
+    <line x1="32" y1="404" x2="1176" y2="404" stroke="rgba(22,20,18,0.15)" stroke-width="0.8"/>
+    <text x="32" y="422" fill="#45413B" font-size="8" font-family="'IBM Plex Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+    <rect x="96" y="414" width="14" height="10" fill="rgba(168,60,12,0.08)" stroke="#A83C0C" stroke-width="1"/>
+    <text x="116" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">Focal: build step, live host</text>
+    <rect x="272" y="414" width="14" height="10" fill="rgba(22,20,18,0.05)" stroke="#45413B" stroke-width="1"/>
+    <text x="292" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">Source you edit</text>
+    <rect x="392" y="414" width="14" height="10" fill="#F7F5F1" stroke="#161412" stroke-width="1"/>
+    <text x="412" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">Files that ship</text>
+    <rect x="508" y="414" width="14" height="10" fill="rgba(22,20,18,0.03)" stroke="rgba(22,20,18,0.45)" stroke-width="1"/>
+    <text x="528" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">Hosted service</text>
+    <rect x="624" y="414" width="14" height="10" fill="rgba(69,65,59,0.10)" stroke="#6B665E" stroke-width="1"/>
+    <text x="644" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">User / external</text>
+    <line x1="752" y1="419" x2="780" y2="419" stroke="#A83C0C" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+    <text x="788" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">Build output</text>
+    <line x1="872" y1="419" x2="900" y2="419" stroke="#45413B" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <text x="908" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">Push / serve</text>
+    <line x1="988" y1="419" x2="1016" y2="419" stroke="#45413B" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+    <text x="1024" y="422" fill="#45413B" font-size="9" font-family="'IBM Plex Sans', sans-serif">Outbound link, leaves the site</text>
+  </svg>
+  </div>
+</div>
+</body>
+</html>

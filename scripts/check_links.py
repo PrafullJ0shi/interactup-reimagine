@@ -1,4 +1,4 @@
-"""Check every external link in index.html and report its HTTP status.
+"""Check every external link in index.html and immersion.html and report its HTTP status.
 
 Run:  python scripts/check_links.py
 Uses only the standard library. Exit code 1 if any link returns 4xx/5xx.
@@ -28,7 +28,7 @@ def status(url):
 
 
 def main():
-    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    html = "".join((ROOT / p).read_text(encoding="utf-8") for p in ("index.html", "immersion.html"))
     links = sorted(set(re.findall(r'href="(https?://[^"]+)"', html)))
     bad = 0
     for url in links:
