@@ -81,8 +81,6 @@ python -m http.server 8000
 # open http://localhost:8000 in your browser
 ```
 
-Opening `index.html` by double-clicking also works, apart from the 404 page.
-
 ### Edit and rebuild
 
 `index.html` is generated from `src/index.template.html`. The build inlines the streak-ladder SVG and the archive list:
