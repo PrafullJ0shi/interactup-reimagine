@@ -112,6 +112,7 @@ details p{margin:var(--s-2) 0 0;color:var(--muted);font-family:var(--sans)}
   .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   .stack tr{display:block;border-bottom:1px solid var(--ink);padding:var(--s-3) 0}
   .stack th,.stack td{display:block;border:0;padding:var(--s-1) 0!important}
+  .stack td[data-label="Cadence"],.stack td[data-label="Cost"]{display:inline-block;width:50%;vertical-align:top}
   .stack td[data-label]::before{content:attr(data-label);display:block;font-size:var(--t-xs);line-height:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
 }
 
