@@ -4,7 +4,7 @@ Design system for the InteractUp website reimagination. Written before any page 
 
 ## 1. Intent
 
-InteractUp is a student community for public speaking, peer support and leadership. The current site carries that content, but it sits behind a splash loader, a 12-item sidebar, a theme toggle, a 3D orbit animation, heavy media and a member/admin console bundled into the same page (15.6 MB transferred; mobile LCP 26.9 s in Lighthouse).
+InteractUp is a student community for public speaking, peer support and leadership. The current site carries that content, but it sits behind a splash loader, a 12-item sidebar, a theme toggle, a 3D orbit animation, heavy media and a member/admin console bundled into the same page (15,677 KiB transferred; mobile LCP 27.2 s, median of 3 Lighthouse runs).
 
 The redesign treats the site as a **printed programme**: a reader should be able to answer three questions in under a minute.
 
