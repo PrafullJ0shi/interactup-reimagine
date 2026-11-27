@@ -55,7 +55,7 @@
         if (link) {
           var a = document.createElement("a");
           a.href = link.href; a.rel = "noopener";
-          a.textContent = link.firstChild.textContent + " to " + name;
+          a.textContent = link.textContent.replace(/\s+/g, " ").trim();
           li.appendChild(a);
         }
         return li;
