@@ -84,7 +84,7 @@ small,.sans{font-family:var(--sans)}
 .pillars li::before{content:counter(p,decimal-leading-zero);display:block;font:600 var(--t-xs)/18px var(--sans);color:var(--accent);letter-spacing:.08em;margin-bottom:var(--s-2)}
 .pillars h3{margin-bottom:var(--s-1)}
 .pillars p{margin:0;color:var(--muted)}
-@media (min-width:900px){.pillars{grid-template-columns:1.15fr 1fr .9fr;gap:var(--s-6)}}
+@media (min-width:900px){.pillars{grid-template-columns:1.15fr 1fr .9fr;gap:var(--s-6)}.pillars.steps{grid-template-columns:1fr 1fr;gap:var(--s-5)}}
 
 /* Filters */
 .filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-5) 0 var(--s-4);padding:0;border:0}
